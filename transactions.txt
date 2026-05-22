@@ -1,0 +1,180 @@
+2026-01-25 21:04:33 |
+---------- FAKTURA ----------
+Milk 1L - 38.0 zł
+Tomato - 75.0 zł
+Avocado - 55.0 zł
+Ice Cream - 25.0 zł
+Mineral Water - 15.5 zł
+Pasta 500g - 35.0 zł
+White Bread - 22.0 zł
+Ice Cream - 25.0 zł
+Yogurt Strawberry - 18.5 zł
+Coffee Arabica - 150.0 zł
+Milk 1L - 38.0 zł
+Salmon Steak - 550.0 zł
+Banana - 32.5 zł
+Salmon Steak - 550.0 zł
+Coffee Arabica - 150.0 zł
+Ice Cream - 25.0 zł
+Potato - 18.0 zł
+Apple Gala - 45.0 zł
+Potato - 18.0 zł
+Pasta 500g - 35.0 zł
+Salmon Steak - 550.0 zł
+Eggs 10pcs - 55.0 zł
+Dark Chocolate - 42.0 zł
+-------------------------
+SUMA PTU: 590,53 zł
+SUMA PLN: 3158,03 zł
+-------------------------
+
+2026-01-25 21:05:53 | 
+---------- PARAGON ----------
+Potato - 18.0 zł
+Banana - 32.5 zł
+Pasta 500g - 35.0 zł
+Salmon Steak - 550.0 zł
+Banana - 32.5 zł
+Dark Chocolate - 42.0 zł
+White Bread - 22.0 zł
+Yogurt Strawberry - 18.5 zł
+Coffee Arabica - 150.0 zł
+-------------------------
+SUMA PTU: 72,04 zł
+SUMA PLN: 972,54 zł
+-------------------------
+
+2026-01-25 21:05:56 | 
+---------- FAKTURA ----------
+Chicken Fillet - 185.0 zł
+Pasta 500g - 35.0 zł
+Coffee Arabica - 150.0 zł
+Mineral Water - 15.5 zł
+Mineral Water - 15.5 zł
+Eggs 10pcs - 55.0 zł
+Chicken Fillet - 185.0 zł
+Orange Juice - 65.0 zł
+-------------------------
+SUMA PTU: 162,38 zł
+SUMA PLN: 868,38 zł
+-------------------------
+
+2026-01-25 22:32:52 | 
+---------- FAKTURA ----------
+Ice Cream - 25.0 zł
+Eggs 10pcs - 55.0 zł
+Apple Gala - 45.0 zł
+Banana - 32.5 zł
+Eggs 10pcs - 55.0 zł
+Yogurt Strawberry - 18.5 zł
+Yogurt Strawberry - 18.5 zł
+Orange Juice - 65.0 zł
+Butter 200g - 72.0 zł
+Potato - 18.0 zł
+Yogurt Strawberry - 18.5 zł
+Apple Gala - 45.0 zł
+-------------------------
+SUMA PTU: 107,64 zł
+SUMA PLN: 575,64 zł
+-------------------------
+
+2026-01-25 22:33:14 | 
+---------- PARAGON ----------
+Coca-Cola 0.5L - 24.5 zł
+Banana - 32.5 zł
+-------------------------
+SUMA PTU: 4,56 zł
+SUMA PLN: 61,56 zł
+-------------------------
+
+2026-01-25 22:35:02 | 
+---------- PARAGON ----------
+Coffee Arabica - 150.0 zł
+Eggs 10pcs - 55.0 zł
+Coffee Arabica - 150.0 zł
+-------------------------
+SUMA PTU: 28,40 zł
+SUMA PLN: 383,40 zł
+-------------------------
+
+2026-01-25 22:35:15 | 
+---------- PARAGON ----------
+White Bread - 22.0 zł
+Ice Cream - 25.0 zł
+-------------------------
+SUMA PTU: 3,76 zł
+SUMA PLN: 50,76 zł
+-------------------------
+
+2026-01-25 22:43:39 | 
+---------- PARAGON ----------
+Eggs 10pcs - 55.0 zł
+White Bread - 22.0 zł
+Butter 200g - 72.0 zł
+Orange Juice - 65.0 zł
+Tomato - 75.0 zł
+Salmon Steak - 550.0 zł
+Pasta 500g - 35.0 zł
+-------------------------
+SUMA PTU: 69,92 zł
+SUMA PLN: 943,92 zł
+-------------------------
+
+2026-01-25 22:43:43 | 
+---------- PARAGON ----------
+Ice Cream - 25.0 zł
+Ice Cream - 25.0 zł
+Yogurt Strawberry - 18.5 zł
+Salmon Steak - 550.0 zł
+Coca-Cola 0.5L - 24.5 zł
+Apple Gala - 45.0 zł
+Eggs 10pcs - 55.0 zł
+-------------------------
+SUMA PTU: 59,44 zł
+SUMA PLN: 802,44 zł
+-------------------------
+
+2026-01-25 22:44:13 | 
+---------- FAKTURA ----------
+Dark Chocolate - 42.0 zł
+Dark Chocolate - 42.0 zł
+White Bread - 22.0 zł
+Mineral Water - 15.5 zł
+-------------------------
+SUMA PTU: 27,95 zł
+SUMA PLN: 149,45 zł
+-------------------------
+
+2026-05-22 02:58:13 | 
+---------- FAKTURA ----------
+Coffee Arabica - 150.0 zł
+Milk 1L - 38.0 zł
+Orange Juice - 65.0 zł
+Yogurt Strawberry - 18.5 zł
+Ice Cream - 25.0 zł
+-------------------------
+SUMA PTU: 68,20 zł
+SUMA PLN: 364,70 zł
+-------------------------
+
+2026-05-22 02:58:18 | 
+---------- PARAGON ----------
+Potato - 18.0 zł
+Coffee Arabica - 150.0 zł
+White Bread - 22.0 zł
+-------------------------
+SUMA PTU: 15,20 zł
+SUMA PLN: 205,20 zł
+-------------------------
+
+2026-05-22 02:58:23 | 
+---------- FAKTURA ----------
+Coca-Cola 0.5L - 24.5 zł
+Mineral Water - 15.5 zł
+Mineral Water - 15.5 zł
+White Bread - 22.0 zł
+-------------------------
+SUMA PTU: 17,83 zł
+SUMA PLN: 95,33 zł
+-------------------------
+
